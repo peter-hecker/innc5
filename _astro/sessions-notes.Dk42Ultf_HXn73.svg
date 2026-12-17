@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 986 630" width="986" height="630" role="img" aria-label="innc5 — Shell Sessions &amp; Side-by-Side Notes (Dark Theme)">
+<defs>
+  <clipPath id="term-clip">
+    <rect x="0" y="0" width="100%" height="100%" rx="10" ry="10"/>
+  </clipPath>
+</defs>
+<style>
+  text {
+    font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, Menlo, Consolas, monospace;
+    font-size: 13.5px;
+    white-space: pre;
+  }
+  .title {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+    font-size: 12px;
+    fill: #9da5b4;
+  }
+</style>
+<g clip-path="url(#term-clip)">
+  <rect x="0" y="0" width="986" height="630" fill="#191d27"/>
+  <rect x="0" y="0" width="986" height="34" fill="#181a1f"/>
+  <circle cx="20" cy="17" r="5.5" fill="#ff5f56"/>
+  <circle cx="38" cy="17" r="5.5" fill="#ffbd2e"/>
+  <circle cx="56" cy="17" r="5.5" fill="#27c93f"/>
+  <text x="493.0" y="21" text-anchor="middle" class="title">innc5 — Shell Sessions &amp; Side-by-Side Notes (Dark Theme)</text>
+
+  <rect x="14.0" y="44.0" width="958.0" height="18.4" fill="#3b4252"/>
+  <rect x="22.4" y="80.0" width="210.4" height="18.4" fill="#88c0d0"/>
+  <rect x="22.4" y="98.0" width="210.4" height="18.4" fill="#88c0d0"/>
+  <rect x="652.4" y="548.0" width="319.6" height="18.4" fill="#3b4252"/>
+  <rect x="14.0" y="566.0" width="958.0" height="18.4" fill="#3b4252"/>
+  <rect x="22.4" y="602.0" width="84.4" height="18.4" fill="#3b4252"/>
+  <rect x="123.2" y="602.0" width="76.0" height="18.4" fill="#3b4252"/>
+  <rect x="215.6" y="602.0" width="84.4" height="18.4" fill="#3b4252"/>
+  <rect x="316.4" y="602.0" width="76.0" height="18.4" fill="#3b4252"/>
+  <rect x="408.8" y="602.0" width="84.4" height="18.4" fill="#3b4252"/>
+  <rect x="602.0" y="602.0" width="76.0" height="18.4" fill="#3b4252"/>
+  <rect x="694.4" y="602.0" width="84.4" height="18.4" fill="#3b4252"/>
+  <rect x="795.2" y="602.0" width="76.0" height="18.4" fill="#3b4252"/>
+  <rect x="896.0" y="602.0" width="76.0" height="18.4" fill="#3b4252"/>
+  <text x="22.4" y="57.8" fill="#e5e9f0">innc5 - Sessions | 1 running | 0 unread - b Notices</text>
+  <text x="14.0" y="75.8" fill="#d8dee9">╔══ Shell sessions (3) ═══╗╔══════ innc5-dev · Codex | shell running ══════╗┌ Session notes ─────────────────────┐</text>
+  <text x="14.0" y="93.8" fill="#d8dee9">║</text>
+  <text x="22.4" y="93.8" fill="#191d27" font-weight="700">* innc5-dev</text>
+  <text x="190.4" y="93.8" fill="#191d27" font-weight="700">[Cdx]</text>
+  <text x="232.4" y="93.8" fill="#d8dee9">║║</text>
+  <text x="249.2" y="93.8" fill="#11a8cd" font-weight="700">$ cargo test -- --test-threads=1</text>
+  <text x="644.0" y="93.8" fill="#d8dee9">║│Release checklist</text>
+  <text x="963.2" y="93.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="111.8" fill="#d8dee9">║</text>
+  <text x="22.4" y="111.8" fill="#191d27" font-weight="700">shell running</text>
+  <text x="232.4" y="111.8" fill="#d8dee9">║║</text>
+  <text x="274.4" y="111.8" fill="#d8dee9">Compiling its-not-nc5 v0.9.0 (/workspace/inn║│- cargo test --test-threads=1</text>
+  <text x="963.2" y="111.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="129.8" fill="#d8dee9">║</text>
+  <text x="22.4" y="129.8" fill="#81a1c1">─────────────────────────</text>
+  <text x="232.4" y="129.8" fill="#d8dee9">║║</text>
+  <text x="282.8" y="129.8" fill="#d8dee9">Finished `test` profile [unoptimized + debu║│- innc5 --key-report</text>
+  <text x="963.2" y="129.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="147.8" fill="#d8dee9">║</text>
+  <text x="22.4" y="147.8" fill="#d8dee9" font-weight="700">* test-watch</text>
+  <text x="190.4" y="147.8" fill="#d8dee9">[Sh] ║║</text>
+  <text x="291.2" y="147.8" fill="#d8dee9">Running unittests src/lib.rs</text>
+  <text x="644.0" y="147.8" fill="#d8dee9">║│- docgen --check (CI gate)</text>
+  <text x="963.2" y="147.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="165.8" fill="#d8dee9">║</text>
+  <text x="22.4" y="165.8" fill="#81a1c1">saved history</text>
+  <text x="190.4" y="165.8" fill="#ebcb8b">2 new</text>
+  <text x="232.4" y="165.8" fill="#d8dee9">║║</text>
+  <text x="644.0" y="165.8" fill="#d8dee9">║│</text>
+  <text x="963.2" y="165.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="183.8" fill="#d8dee9">║</text>
+  <text x="22.4" y="183.8" fill="#81a1c1">─────────────────────────</text>
+  <text x="232.4" y="183.8" fill="#d8dee9">║║running 196 tests</text>
+  <text x="644.0" y="183.8" fill="#d8dee9">║│</text>
+  <text x="963.2" y="183.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="201.8" fill="#d8dee9">║</text>
+  <text x="22.4" y="201.8" fill="#d8dee9" font-weight="700">docs-review</text>
+  <text x="190.4" y="201.8" fill="#d8dee9">[Cl] ║║test appearance::tests::detects_terminal_color_║│</text>
+  <text x="963.2" y="201.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="219.8" fill="#d8dee9">║</text>
+  <text x="22.4" y="219.8" fill="#81a1c1">saved history</text>
+  <text x="232.4" y="219.8" fill="#d8dee9">║║test terminal::links::tests::resolves_file_line║│</text>
+  <text x="963.2" y="219.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="237.8" fill="#d8dee9">║</text>
+  <text x="232.4" y="237.8" fill="#d8dee9">║║test terminal::prefix::tests::registry_has_uniq║│</text>
+  <text x="963.2" y="237.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="255.8" fill="#d8dee9">║</text>
+  <text x="232.4" y="255.8" fill="#d8dee9">║║test watcher::tests::coalesces_burst_events ...║│</text>
+  <text x="963.2" y="255.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="273.8" fill="#d8dee9">║</text>
+  <text x="232.4" y="273.8" fill="#d8dee9">║║</text>
+  <text x="644.0" y="273.8" fill="#d8dee9">║│</text>
+  <text x="963.2" y="273.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="291.8" fill="#d8dee9">║</text>
+  <text x="232.4" y="291.8" fill="#d8dee9">║║test result:</text>
+  <text x="358.4" y="291.8" fill="#0dbc79" font-weight="700">ok</text>
+  <text x="375.2" y="291.8" fill="#d8dee9">. 196 passed; 0 failed; 0 ignore║│</text>
+  <text x="963.2" y="291.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="309.8" fill="#d8dee9">║</text>
+  <text x="232.4" y="309.8" fill="#d8dee9">║║</text>
+  <text x="644.0" y="309.8" fill="#d8dee9">║│</text>
+  <text x="963.2" y="309.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="327.8" fill="#d8dee9">║</text>
+  <text x="232.4" y="327.8" fill="#d8dee9">║║</text>
+  <text x="249.2" y="327.8" fill="#e5e510">warning:</text>
+  <text x="324.8" y="327.8" fill="#d8dee9">clickable link demo at</text>
+  <text x="518.0" y="327.8" fill="#d8dee9" text-decoration="underline">src/terminal/li</text>
+  <text x="644.0" y="327.8" fill="#d8dee9">║│</text>
+  <text x="963.2" y="327.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="345.8" fill="#d8dee9">║</text>
+  <text x="232.4" y="345.8" fill="#d8dee9">║║</text>
+  <text x="249.2" y="345.8" fill="#11a8cd" font-weight="700">$</text>
+  <text x="644.0" y="345.8" fill="#d8dee9">║│</text>
+  <text x="963.2" y="345.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="363.8" fill="#d8dee9">║</text>
+  <text x="232.4" y="363.8" fill="#d8dee9">║║</text>
+  <text x="644.0" y="363.8" fill="#d8dee9">║│</text>
+  <text x="963.2" y="363.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="381.8" fill="#d8dee9">║</text>
+  <text x="232.4" y="381.8" fill="#d8dee9">║║</text>
+  <text x="644.0" y="381.8" fill="#d8dee9">║│</text>
+  <text x="963.2" y="381.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="399.8" fill="#d8dee9">║</text>
+  <text x="232.4" y="399.8" fill="#d8dee9">║║</text>
+  <text x="644.0" y="399.8" fill="#d8dee9">║│</text>
+  <text x="963.2" y="399.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="417.8" fill="#d8dee9">║</text>
+  <text x="232.4" y="417.8" fill="#d8dee9">║║</text>
+  <text x="644.0" y="417.8" fill="#d8dee9">║│</text>
+  <text x="963.2" y="417.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="435.8" fill="#d8dee9">║</text>
+  <text x="232.4" y="435.8" fill="#d8dee9">║║</text>
+  <text x="644.0" y="435.8" fill="#d8dee9">║│</text>
+  <text x="963.2" y="435.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="453.8" fill="#d8dee9">║</text>
+  <text x="232.4" y="453.8" fill="#d8dee9">║║</text>
+  <text x="644.0" y="453.8" fill="#d8dee9">║│</text>
+  <text x="963.2" y="453.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="471.8" fill="#d8dee9">║</text>
+  <text x="232.4" y="471.8" fill="#d8dee9">║║</text>
+  <text x="644.0" y="471.8" fill="#d8dee9">║│</text>
+  <text x="963.2" y="471.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="489.8" fill="#d8dee9">║</text>
+  <text x="232.4" y="489.8" fill="#d8dee9">║║</text>
+  <text x="644.0" y="489.8" fill="#d8dee9">║│</text>
+  <text x="963.2" y="489.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="507.8" fill="#d8dee9">║</text>
+  <text x="232.4" y="507.8" fill="#d8dee9">║║</text>
+  <text x="644.0" y="507.8" fill="#d8dee9">║│</text>
+  <text x="963.2" y="507.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="525.8" fill="#d8dee9">║</text>
+  <text x="232.4" y="525.8" fill="#d8dee9">║║</text>
+  <text x="644.0" y="525.8" fill="#d8dee9">║│</text>
+  <text x="963.2" y="525.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="543.8" fill="#d8dee9">║</text>
+  <text x="232.4" y="543.8" fill="#d8dee9">║║</text>
+  <text x="644.0" y="543.8" fill="#d8dee9">║└────────────────────────────────────┘</text>
+  <text x="14.0" y="561.8" fill="#d8dee9">╚═════════════════════════╝╚═══════════════════════════════════════════════╝</text>
+  <text x="652.4" y="561.8" fill="#e5e9f0">Autosaved with session | Ln 4 Col 1</text>
+  <text x="14.0" y="579.8" fill="#e5e9f0">innc5-dev | /bin/zsh | /workspace/innc5</text>
+  <text x="652.4" y="579.8" fill="#e5e9f0">F8 Input | F5 Zoom | Shift+arrows Sele</text>
+  <text x="14.0" y="597.8" fill="#d8dee9">Ctrl-A prefix | Ctrl+Click open file:line:col | e Notes | / Search</text>
+  <text x="14.0" y="615.8" fill="#d8dee9">1</text>
+  <text x="22.4" y="615.8" fill="#e5e9f0">Help (?)</text>
+  <text x="114.8" y="615.8" fill="#d8dee9">2</text>
+  <text x="123.2" y="615.8" fill="#e5e9f0">Files (f)</text>
+  <text x="207.2" y="615.8" fill="#d8dee9">3</text>
+  <text x="215.6" y="615.8" fill="#e5e9f0">Term (i)</text>
+  <text x="308.0" y="615.8" fill="#d8dee9">4</text>
+  <text x="316.4" y="615.8" fill="#e5e9f0">Work (w)</text>
+  <text x="400.4" y="615.8" fill="#d8dee9">5</text>
+  <text x="408.8" y="615.8" fill="#e5e9f0">Git (g)</text>
+  <text x="501.2" y="615.8" fill="#81a1c1" opacity="0.65">6Restart</text>
+  <text x="593.6" y="615.8" fill="#d8dee9">7</text>
+  <text x="602.0" y="615.8" fill="#e5e9f0">New (n)</text>
+  <text x="686.0" y="615.8" fill="#d8dee9">8</text>
+  <text x="694.4" y="615.8" fill="#e5e9f0">Stop (x)</text>
+  <text x="786.8" y="615.8" fill="#d8dee9">9</text>
+  <text x="795.2" y="615.8" fill="#e5e9f0">Menu</text>
+  <text x="879.2" y="615.8" fill="#d8dee9">10</text>
+  <text x="896.0" y="615.8" fill="#e5e9f0">Quit (q)</text>
+</g>
+<rect x="0.5" y="0.5" width="985" height="629" rx="10" ry="10" fill="none" stroke="#30363d" stroke-width="1"/>
+</svg>

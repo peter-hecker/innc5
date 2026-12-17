@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 986 630" width="986" height="630" role="img" aria-label="innc5 — Git Status &amp; Unified Diff Inspector (g)">
+<defs>
+  <clipPath id="term-clip">
+    <rect x="0" y="0" width="100%" height="100%" rx="10" ry="10"/>
+  </clipPath>
+</defs>
+<style>
+  text {
+    font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, Menlo, Consolas, monospace;
+    font-size: 13.5px;
+    white-space: pre;
+  }
+  .title {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+    font-size: 12px;
+    fill: #9da5b4;
+  }
+</style>
+<g clip-path="url(#term-clip)">
+  <rect x="0" y="0" width="986" height="630" fill="#191d27"/>
+  <rect x="0" y="0" width="986" height="34" fill="#181a1f"/>
+  <circle cx="20" cy="17" r="5.5" fill="#ff5f56"/>
+  <circle cx="38" cy="17" r="5.5" fill="#ffbd2e"/>
+  <circle cx="56" cy="17" r="5.5" fill="#27c93f"/>
+  <text x="493.0" y="21" text-anchor="middle" class="title">innc5 — Git Status &amp; Unified Diff Inspector (g)</text>
+
+  <rect x="14.0" y="44.0" width="958.0" height="18.4" fill="#3b4252"/>
+  <rect x="14.0" y="602.0" width="958.0" height="18.4" fill="#3b4252"/>
+  <text x="22.4" y="57.8" fill="#e5e9f0">Left</text>
+  <text x="72.8" y="57.8" fill="#e5e9f0">Files</text>
+  <text x="131.6" y="57.8" fill="#e5e9f0">Commands</text>
+  <text x="215.6" y="57.8" fill="#e5e9f0">Options</text>
+  <text x="291.2" y="57.8" fill="#e5e9f0">Right</text>
+  <text x="14.0" y="75.8" fill="#d8dee9">┌ Git · Unstaged · src/terminal/links.rs · /workspace/innc5 · main ──────────────────────────────────────────────┐</text>
+  <text x="14.0" y="93.8" fill="#d8dee9">│</text>
+  <text x="22.4" y="93.8" fill="#ebcb8b">diff --git a/src/terminal/links.rs b/src/terminal/links.rs</text>
+  <text x="963.2" y="93.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="111.8" fill="#d8dee9">│index 8a3f21c..c91e40b 100644</text>
+  <text x="963.2" y="111.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="129.8" fill="#d8dee9">│</text>
+  <text x="22.4" y="129.8" fill="#f14c4c">--- a/src/terminal/links.rs</text>
+  <text x="963.2" y="129.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="147.8" fill="#d8dee9">│</text>
+  <text x="22.4" y="147.8" fill="#23d18b">+++ b/src/terminal/links.rs</text>
+  <text x="963.2" y="147.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="165.8" fill="#d8dee9">│</text>
+  <text x="22.4" y="165.8" fill="#ebcb8b">@@ -18,12 +18,18 @@ pub fn resolve_link(token: &amp;str, workspace: &amp;Path) -&gt; Option&lt;ResolvedTerminalLin</text>
+  <text x="963.2" y="165.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="183.8" fill="#d8dee9">│</text>
+  <text x="64.4" y="183.8" fill="#d8dee9">let candidate = if Path::new(raw_path).is_absolute() {</text>
+  <text x="963.2" y="183.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="201.8" fill="#d8dee9">│</text>
+  <text x="98.0" y="201.8" fill="#d8dee9">PathBuf::from(raw_path)</text>
+  <text x="963.2" y="201.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="219.8" fill="#d8dee9">│</text>
+  <text x="64.4" y="219.8" fill="#d8dee9">} else {</text>
+  <text x="963.2" y="219.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="237.8" fill="#d8dee9">│</text>
+  <text x="98.0" y="237.8" fill="#d8dee9">workspace.join(raw_path)</text>
+  <text x="963.2" y="237.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="255.8" fill="#d8dee9">│</text>
+  <text x="64.4" y="255.8" fill="#d8dee9">};</text>
+  <text x="963.2" y="255.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="273.8" fill="#d8dee9">│</text>
+  <text x="963.2" y="273.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="291.8" fill="#d8dee9">│</text>
+  <text x="22.4" y="291.8" fill="#f14c4c">-</text>
+  <text x="64.4" y="291.8" fill="#f14c4c">if !candidate.exists() {</text>
+  <text x="963.2" y="291.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="309.8" fill="#d8dee9">│</text>
+  <text x="22.4" y="309.8" fill="#23d18b">+</text>
+  <text x="64.4" y="309.8" fill="#23d18b">// Guard against path traversal escaping the workspace root.</text>
+  <text x="963.2" y="309.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="327.8" fill="#d8dee9">│</text>
+  <text x="22.4" y="327.8" fill="#23d18b">+</text>
+  <text x="64.4" y="327.8" fill="#23d18b">if candidate</text>
+  <text x="963.2" y="327.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="345.8" fill="#d8dee9">│</text>
+  <text x="22.4" y="345.8" fill="#23d18b">+</text>
+  <text x="98.0" y="345.8" fill="#23d18b">.components()</text>
+  <text x="963.2" y="345.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="363.8" fill="#d8dee9">│</text>
+  <text x="22.4" y="363.8" fill="#23d18b">+</text>
+  <text x="98.0" y="363.8" fill="#23d18b">.any(|c| matches!(c, Component::ParentDir))</text>
+  <text x="963.2" y="363.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="381.8" fill="#d8dee9">│</text>
+  <text x="22.4" y="381.8" fill="#23d18b">+</text>
+  <text x="64.4" y="381.8" fill="#23d18b">{</text>
+  <text x="963.2" y="381.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="399.8" fill="#d8dee9">│</text>
+  <text x="22.4" y="399.8" fill="#23d18b">+</text>
+  <text x="98.0" y="399.8" fill="#23d18b">return None;</text>
+  <text x="963.2" y="399.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="417.8" fill="#d8dee9">│</text>
+  <text x="22.4" y="417.8" fill="#23d18b">+</text>
+  <text x="64.4" y="417.8" fill="#23d18b">}</text>
+  <text x="963.2" y="417.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="435.8" fill="#d8dee9">│</text>
+  <text x="22.4" y="435.8" fill="#23d18b">+</text>
+  <text x="64.4" y="435.8" fill="#23d18b">if !candidate.is_file() {</text>
+  <text x="963.2" y="435.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="453.8" fill="#d8dee9">│</text>
+  <text x="98.0" y="453.8" fill="#d8dee9">return None;</text>
+  <text x="963.2" y="453.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="471.8" fill="#d8dee9">│</text>
+  <text x="64.4" y="471.8" fill="#d8dee9">}</text>
+  <text x="963.2" y="471.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="489.8" fill="#d8dee9">│</text>
+  <text x="963.2" y="489.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="507.8" fill="#d8dee9">│</text>
+  <text x="64.4" y="507.8" fill="#d8dee9">Some(ResolvedTerminalLink {</text>
+  <text x="963.2" y="507.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="525.8" fill="#d8dee9">│</text>
+  <text x="98.0" y="525.8" fill="#d8dee9">path: candidate,</text>
+  <text x="963.2" y="525.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="543.8" fill="#d8dee9">│</text>
+  <text x="98.0" y="543.8" fill="#d8dee9">line,</text>
+  <text x="963.2" y="543.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="561.8" fill="#d8dee9">│</text>
+  <text x="98.0" y="561.8" fill="#d8dee9">column,</text>
+  <text x="963.2" y="561.8" fill="#d8dee9">│</text>
+  <text x="14.0" y="579.8" fill="#d8dee9">└n Worktree | Enter Diff | Tab Layer | r Refresh | f Files | e Edit | Esc Back───────────────────────────────────┘</text>
+  <text x="14.0" y="615.8" fill="#e5e9f0">Esc Back | Enter Diff | Tab Layer | n Worktree | r Refresh | f Files | e Edit</text>
+</g>
+<rect x="0.5" y="0.5" width="985" height="629" rx="10" ry="10" fill="none" stroke="#30363d" stroke-width="1"/>
+</svg>

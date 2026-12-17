@@ -1,0 +1,244 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 986 630" width="986" height="630" role="img" aria-label="innc5 — Searchable Keyboard Shortcuts Reference (Alt-K)">
+<defs>
+  <clipPath id="term-clip">
+    <rect x="0" y="0" width="100%" height="100%" rx="10" ry="10"/>
+  </clipPath>
+</defs>
+<style>
+  text {
+    font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, Menlo, Consolas, monospace;
+    font-size: 13.5px;
+    white-space: pre;
+  }
+  .title {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+    font-size: 12px;
+    fill: #9da5b4;
+  }
+</style>
+<g clip-path="url(#term-clip)">
+  <rect x="0" y="0" width="986" height="630" fill="#0000aa"/>
+  <rect x="0" y="0" width="986" height="34" fill="#181a1f"/>
+  <circle cx="20" cy="17" r="5.5" fill="#ff5f56"/>
+  <circle cx="38" cy="17" r="5.5" fill="#ffbd2e"/>
+  <circle cx="56" cy="17" r="5.5" fill="#27c93f"/>
+  <text x="493.0" y="21" text-anchor="middle" class="title">innc5 — Searchable Keyboard Shortcuts Reference (Alt-K)</text>
+
+  <rect x="14.0" y="44.0" width="958.0" height="18.4" fill="#00aaaa"/>
+  <rect x="123.2" y="98.0" width="739.6" height="18.4" fill="#00aaaa"/>
+  <rect x="123.2" y="116.0" width="84.4" height="18.4" fill="#00aaaa"/>
+  <rect x="207.2" y="116.0" width="571.6" height="18.4" fill="#1e1e1e"/>
+  <rect x="778.4" y="116.0" width="84.4" height="18.4" fill="#00aaaa"/>
+  <rect x="123.2" y="134.0" width="739.6" height="18.4" fill="#00aaaa"/>
+  <rect x="123.2" y="152.0" width="739.6" height="18.4" fill="#00aaaa"/>
+  <rect x="123.2" y="170.0" width="739.6" height="18.4" fill="#00aaaa"/>
+  <rect x="22.4" y="188.0" width="840.4" height="18.4" fill="#00aaaa"/>
+  <rect x="123.2" y="206.0" width="739.6" height="18.4" fill="#00aaaa"/>
+  <rect x="123.2" y="224.0" width="739.6" height="18.4" fill="#00aaaa"/>
+  <rect x="123.2" y="242.0" width="739.6" height="18.4" fill="#00aaaa"/>
+  <rect x="123.2" y="260.0" width="739.6" height="18.4" fill="#00aaaa"/>
+  <rect x="123.2" y="278.0" width="739.6" height="18.4" fill="#00aaaa"/>
+  <rect x="123.2" y="296.0" width="739.6" height="18.4" fill="#00aaaa"/>
+  <rect x="123.2" y="314.0" width="739.6" height="18.4" fill="#00aaaa"/>
+  <rect x="123.2" y="332.0" width="739.6" height="18.4" fill="#00aaaa"/>
+  <rect x="123.2" y="350.0" width="739.6" height="18.4" fill="#00aaaa"/>
+  <rect x="123.2" y="368.0" width="739.6" height="18.4" fill="#00aaaa"/>
+  <rect x="123.2" y="386.0" width="739.6" height="18.4" fill="#00aaaa"/>
+  <rect x="123.2" y="404.0" width="739.6" height="18.4" fill="#00aaaa"/>
+  <rect x="123.2" y="422.0" width="739.6" height="18.4" fill="#00aaaa"/>
+  <rect x="123.2" y="440.0" width="739.6" height="18.4" fill="#00aaaa"/>
+  <rect x="123.2" y="458.0" width="739.6" height="18.4" fill="#00aaaa"/>
+  <rect x="123.2" y="476.0" width="739.6" height="18.4" fill="#00aaaa"/>
+  <rect x="123.2" y="494.0" width="739.6" height="18.4" fill="#00aaaa"/>
+  <rect x="123.2" y="512.0" width="739.6" height="18.4" fill="#00aaaa"/>
+  <rect x="123.2" y="530.0" width="739.6" height="18.4" fill="#00aaaa"/>
+  <rect x="123.2" y="548.0" width="739.6" height="18.4" fill="#00aaaa"/>
+  <rect x="14.0" y="602.0" width="958.0" height="18.4" fill="#00aaaa"/>
+  <text x="22.4" y="57.8" fill="#000000">Left</text>
+  <text x="72.8" y="57.8" fill="#000000">Files</text>
+  <text x="131.6" y="57.8" fill="#000000">Commands</text>
+  <text x="215.6" y="57.8" fill="#000000">Options</text>
+  <text x="291.2" y="57.8" fill="#000000">Right</text>
+  <text x="14.0" y="75.8" fill="#ffff55">╔══════════════════ /workspace/innc5 ═══════════════════╗</text>
+  <text x="492.8" y="75.8" fill="#00aaaa">╔════════════════ /workspace/innc5/docs ════════════════╗</text>
+  <text x="14.0" y="93.8" fill="#ffff55">║ Name</text>
+  <text x="266.0" y="93.8" fill="#ffff55">│</text>
+  <text x="308.0" y="93.8" fill="#ffff55">Size│Date</text>
+  <text x="434.0" y="93.8" fill="#ffff55">│Time ║</text>
+  <text x="492.8" y="93.8" fill="#00aaaa">║</text>
+  <text x="509.6" y="93.8" fill="#ffff55">Name</text>
+  <text x="744.8" y="93.8" fill="#ffff55">│</text>
+  <text x="786.8" y="93.8" fill="#ffff55">Size│Date</text>
+  <text x="912.8" y="93.8" fill="#ffff55">│Time</text>
+  <text x="963.2" y="93.8" fill="#00aaaa">║</text>
+  <text x="14.0" y="111.8" fill="#ffff55">║</text>
+  <text x="30.8" y="111.8" fill="#55ffff">/..</text>
+  <text x="123.2" y="111.8" fill="#000000">╔═════════════════════════════════ Keyboard Shortcuts ═════════════════════════════════╗</text>
+  <text x="862.4" y="111.8" fill="#55ffff">------│--:--</text>
+  <text x="963.2" y="111.8" fill="#00aaaa">║</text>
+  <text x="14.0" y="129.8" fill="#ffff55">║</text>
+  <text x="30.8" y="129.8" fill="#55ffff">/docs</text>
+  <text x="123.2" y="129.8" fill="#000000">║</text>
+  <text x="140.0" y="129.8" fill="#000000" font-weight="700">Filter:</text>
+  <text x="207.2" y="129.8" fill="#ffffff">git</text>
+  <text x="795.2" y="129.8" fill="#000000">8 / 88 ║</text>
+  <text x="862.4" y="129.8" fill="#55ffff">-12-17│14:20</text>
+  <text x="963.2" y="129.8" fill="#00aaaa">║</text>
+  <text x="14.0" y="147.8" fill="#ffff55">║</text>
+  <text x="30.8" y="147.8" fill="#55ffff">/examples</text>
+  <text x="123.2" y="147.8" fill="#000000">║</text>
+  <text x="140.0" y="147.8" fill="#000000" font-weight="700" text-decoration="underline">File &amp; Content Search</text>
+  <text x="854.0" y="147.8" fill="#000000">║</text>
+  <text x="862.4" y="147.8" fill="#55ffff">-12-17│14:20</text>
+  <text x="963.2" y="147.8" fill="#00aaaa">║</text>
+  <text x="14.0" y="165.8" fill="#ffff55">║</text>
+  <text x="30.8" y="165.8" fill="#55ffff">/src</text>
+  <text x="123.2" y="165.8" fill="#000000">║</text>
+  <text x="140.0" y="165.8" fill="#ffff55" font-weight="700">F5</text>
+  <text x="350.0" y="165.8" fill="#000000">Open Content filters (Files / Exclude /</text>
+  <text x="694.4" y="165.8" fill="#e5e5e5" opacity="0.65">Search</text>
+  <text x="854.0" y="165.8" fill="#000000">║</text>
+  <text x="862.4" y="165.8" fill="#55ffff">-12-17│14:20</text>
+  <text x="963.2" y="165.8" fill="#00aaaa">║</text>
+  <text x="14.0" y="183.8" fill="#ffff55">║</text>
+  <text x="30.8" y="183.8" fill="#55ffff">/tests</text>
+  <text x="123.2" y="183.8" fill="#000000">║</text>
+  <text x="854.0" y="183.8" fill="#000000">║</text>
+  <text x="862.4" y="183.8" fill="#55ffff">-12-17│12:30</text>
+  <text x="963.2" y="183.8" fill="#00aaaa">║</text>
+  <text x="14.0" y="201.8" fill="#ffff55">║</text>
+  <text x="39.2" y="201.8" fill="#000000" font-weight="700">AGENTS.md</text>
+  <text x="123.2" y="201.8" fill="#000000">║</text>
+  <text x="140.0" y="201.8" fill="#000000" font-weight="700" text-decoration="underline">Git, Worktrees &amp; Notices</text>
+  <text x="854.0" y="201.8" fill="#000000">║</text>
+  <text x="862.4" y="201.8" fill="#55ffff" text-decoration="underline">-12-17│14:10</text>
+  <text x="963.2" y="201.8" fill="#00aaaa">║</text>
+  <text x="14.0" y="219.8" fill="#ffff55">║</text>
+  <text x="39.2" y="219.8" fill="#55ffff">Cargo.lock</text>
+  <text x="123.2" y="219.8" fill="#000000">║</text>
+  <text x="140.0" y="219.8" fill="#ffff55" font-weight="700">g / F5</text>
+  <text x="350.0" y="219.8" fill="#000000">Open Git status &amp; diff inspector</text>
+  <text x="694.4" y="219.8" fill="#e5e5e5" opacity="0.65">Files / Sessions</text>
+  <text x="854.0" y="219.8" fill="#000000">║</text>
+  <text x="862.4" y="219.8" fill="#55ffff">-12-17│14:25</text>
+  <text x="963.2" y="219.8" fill="#00aaaa">║</text>
+  <text x="14.0" y="237.8" fill="#ffff55">║</text>
+  <text x="39.2" y="237.8" fill="#55ffff">Cargo.toml</text>
+  <text x="123.2" y="237.8" fill="#000000">║</text>
+  <text x="140.0" y="237.8" fill="#ffff55" font-weight="700">Tab / Enter / r</text>
+  <text x="350.0" y="237.8" fill="#000000">Switch staged/unstaged / Diff / Refresh</text>
+  <text x="694.4" y="237.8" fill="#e5e5e5" opacity="0.65">Git</text>
+  <text x="854.0" y="237.8" fill="#000000">║</text>
+  <text x="862.4" y="237.8" fill="#55ffff">-12-17│14:25</text>
+  <text x="963.2" y="237.8" fill="#00aaaa">║</text>
+  <text x="14.0" y="255.8" fill="#ffff55">║</text>
+  <text x="39.2" y="255.8" fill="#55ffff">CHANGELOG.</text>
+  <text x="123.2" y="255.8" fill="#000000">║</text>
+  <text x="140.0" y="255.8" fill="#ffff55" font-weight="700">n</text>
+  <text x="350.0" y="255.8" fill="#000000">Create new Git task worktree</text>
+  <text x="694.4" y="255.8" fill="#e5e5e5" opacity="0.65">Git</text>
+  <text x="854.0" y="255.8" fill="#000000">║</text>
+  <text x="862.4" y="255.8" fill="#55ffff">-12-17│14:25</text>
+  <text x="963.2" y="255.8" fill="#00aaaa">║</text>
+  <text x="14.0" y="273.8" fill="#ffff55">║</text>
+  <text x="39.2" y="273.8" fill="#55ffff">README.md</text>
+  <text x="123.2" y="273.8" fill="#000000">║</text>
+  <text x="140.0" y="273.8" fill="#ffff55" font-weight="700">f / e</text>
+  <text x="350.0" y="273.8" fill="#000000">Reveal path in files / Edit path</text>
+  <text x="694.4" y="273.8" fill="#e5e5e5" opacity="0.65">Git</text>
+  <text x="854.0" y="273.8" fill="#000000">║</text>
+  <text x="862.4" y="273.8" fill="#55ffff">-12-17│14:25</text>
+  <text x="963.2" y="273.8" fill="#00aaaa">║</text>
+  <text x="14.0" y="291.8" fill="#ffff55">║</text>
+  <text x="39.2" y="291.8" fill="#55ffff">app.rs</text>
+  <text x="123.2" y="291.8" fill="#000000">║</text>
+  <text x="140.0" y="291.8" fill="#ffff55" font-weight="700">b</text>
+  <text x="350.0" y="291.8" fill="#000000">Open Notifications center</text>
+  <text x="694.4" y="291.8" fill="#e5e5e5" opacity="0.65">Files / Sessions</text>
+  <text x="854.0" y="291.8" fill="#000000">║</text>
+  <text x="963.2" y="291.8" fill="#00aaaa">║</text>
+  <text x="14.0" y="309.8" fill="#ffff55">║</text>
+  <text x="39.2" y="309.8" fill="#55ffff">appearance</text>
+  <text x="123.2" y="309.8" fill="#000000">║</text>
+  <text x="140.0" y="309.8" fill="#ffff55" font-weight="700">Enter / m / c</text>
+  <text x="350.0" y="309.8" fill="#000000">Jump to session / Mark all read / Clear</text>
+  <text x="694.4" y="309.8" fill="#e5e5e5" opacity="0.65">Notifications</text>
+  <text x="854.0" y="309.8" fill="#000000">║</text>
+  <text x="963.2" y="309.8" fill="#00aaaa">║</text>
+  <text x="14.0" y="327.8" fill="#ffff55">║</text>
+  <text x="39.2" y="327.8" fill="#55ffff">cli.rs</text>
+  <text x="123.2" y="327.8" fill="#000000">║</text>
+  <text x="854.0" y="327.8" fill="#000000">║</text>
+  <text x="963.2" y="327.8" fill="#00aaaa">║</text>
+  <text x="14.0" y="345.8" fill="#ffff55">║</text>
+  <text x="39.2" y="345.8" fill="#55ffff">clipboard.</text>
+  <text x="123.2" y="345.8" fill="#000000">║</text>
+  <text x="140.0" y="345.8" fill="#000000" font-weight="700" text-decoration="underline">Terminal Prefix Commands</text>
+  <text x="854.0" y="345.8" fill="#000000">║</text>
+  <text x="963.2" y="345.8" fill="#00aaaa">║</text>
+  <text x="14.0" y="363.8" fill="#ffff55">║</text>
+  <text x="39.2" y="363.8" fill="#55ffff">shortcuts.</text>
+  <text x="123.2" y="363.8" fill="#000000">║</text>
+  <text x="140.0" y="363.8" fill="#ffff55" font-weight="700">ctrl-a g</text>
+  <text x="350.0" y="363.8" fill="#000000">Git</text>
+  <text x="694.4" y="363.8" fill="#e5e5e5" opacity="0.65">Prefix · Workspace</text>
+  <text x="854.0" y="363.8" fill="#000000">║</text>
+  <text x="963.2" y="363.8" fill="#00aaaa">║</text>
+  <text x="14.0" y="381.8" fill="#ffff55">║</text>
+  <text x="39.2" y="381.8" fill="#55ffff">watcher.rs</text>
+  <text x="123.2" y="381.8" fill="#000000">║</text>
+  <text x="854.0" y="381.8" fill="#000000">║</text>
+  <text x="963.2" y="381.8" fill="#00aaaa">║</text>
+  <text x="14.0" y="399.8" fill="#ffff55">║</text>
+  <text x="39.2" y="399.8" fill="#55ffff">ÜBERSICHT.</text>
+  <text x="123.2" y="399.8" fill="#000000">║</text>
+  <text x="854.0" y="399.8" fill="#000000">║</text>
+  <text x="963.2" y="399.8" fill="#00aaaa">║</text>
+  <text x="14.0" y="417.8" fill="#ffff55">║</text>
+  <text x="39.2" y="417.8" fill="#55ffff">测</text>
+  <text x="56.0" y="417.8" fill="#55ffff">试</text>
+  <text x="72.8" y="417.8" fill="#55ffff">-notes</text>
+  <text x="123.2" y="417.8" fill="#000000">║</text>
+  <text x="854.0" y="417.8" fill="#000000">║</text>
+  <text x="963.2" y="417.8" fill="#00aaaa">║</text>
+  <text x="14.0" y="435.8" fill="#ffff55">║</text>
+  <text x="123.2" y="435.8" fill="#000000">║</text>
+  <text x="854.0" y="435.8" fill="#000000">║</text>
+  <text x="963.2" y="435.8" fill="#00aaaa">║</text>
+  <text x="14.0" y="453.8" fill="#ffff55">║</text>
+  <text x="123.2" y="453.8" fill="#000000">║</text>
+  <text x="854.0" y="453.8" fill="#000000">║</text>
+  <text x="963.2" y="453.8" fill="#00aaaa">║</text>
+  <text x="14.0" y="471.8" fill="#ffff55">║</text>
+  <text x="123.2" y="471.8" fill="#000000">║</text>
+  <text x="854.0" y="471.8" fill="#000000">║</text>
+  <text x="963.2" y="471.8" fill="#00aaaa">║</text>
+  <text x="14.0" y="489.8" fill="#ffff55">║</text>
+  <text x="123.2" y="489.8" fill="#000000">║</text>
+  <text x="854.0" y="489.8" fill="#000000">║</text>
+  <text x="963.2" y="489.8" fill="#00aaaa">║</text>
+  <text x="14.0" y="507.8" fill="#ffff55">║</text>
+  <text x="123.2" y="507.8" fill="#000000">║</text>
+  <text x="854.0" y="507.8" fill="#000000">║</text>
+  <text x="963.2" y="507.8" fill="#00aaaa">║</text>
+  <text x="14.0" y="525.8" fill="#ffff55">║</text>
+  <text x="123.2" y="525.8" fill="#000000">║</text>
+  <text x="854.0" y="525.8" fill="#000000">║</text>
+  <text x="963.2" y="525.8" fill="#00aaaa">║</text>
+  <text x="14.0" y="543.8" fill="#ffff55">║</text>
+  <text x="22.4" y="543.8" fill="#00aaaa">────────────</text>
+  <text x="123.2" y="543.8" fill="#000000">║</text>
+  <text x="224.0" y="543.8" fill="#000000" font-weight="700">Type to filter | Ctrl-U/Esc Clear | Tab Topics | PgUp/PgDn Scroll</text>
+  <text x="854.0" y="543.8" fill="#000000">║</text>
+  <text x="862.4" y="543.8" fill="#00aaaa">────────────║</text>
+  <text x="14.0" y="561.8" fill="#ffff55">║</text>
+  <text x="22.4" y="561.8" fill="#00aaaa">4280 bytes |</text>
+  <text x="123.2" y="561.8" fill="#000000">╚══════════════════════════════════════════════════════════════════════════════════════╝</text>
+  <text x="963.2" y="561.8" fill="#00aaaa">║</text>
+  <text x="14.0" y="579.8" fill="#ffff55">╚═══════════════════════════════════════════════════════╝</text>
+  <text x="492.8" y="579.8" fill="#00aaaa">╚═══════════════════════════════════════════════════════╝</text>
+  <text x="14.0" y="597.8" fill="#55ffff">Ready | Space/Insert Mark | Ctrl-B Brief/Full | a Sessions | b Notices</text>
+  <text x="14.0" y="615.8" fill="#000000">Type to filter | ↑↓/PgUp/PgDn Scroll | Ctrl-U Clear | Tab Topics | Esc Clear/Close</text>
+</g>
+<rect x="0.5" y="0.5" width="985" height="629" rx="10" ry="10" fill="none" stroke="#30363d" stroke-width="1"/>
+</svg>
