@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 986 630" width="986" height="630" role="img" aria-label="innc5 — Shell Sessions &amp; Side-by-Side Notes (Dark Theme)">
+<defs>
+  <clipPath id="term-clip">
+    <rect x="0" y="0" width="986" height="630" rx="10" ry="10"/>
+  </clipPath>
+</defs>
+<style>
+  text {
+    font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, Menlo, Consolas, monospace;
+    font-size: 14px;
+    white-space: pre;
+  }
+  .title {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+    font-size: 12px;
+    fill: #9da5b4;
+  }
+</style>
+<g clip-path="url(#term-clip)">
+  <rect x="0" y="0" width="986" height="630" fill="#191d27"/>
+  <rect x="0" y="0" width="986" height="34" fill="#181a1f"/>
+  <circle cx="20" cy="17" r="5.5" fill="#ff5f56"/>
+  <circle cx="38" cy="17" r="5.5" fill="#ffbd2e"/>
+  <circle cx="56" cy="17" r="5.5" fill="#27c93f"/>
+  <text x="493.0" y="21" text-anchor="middle" class="title">innc5 — Shell Sessions &amp; Side-by-Side Notes (Dark Theme)</text>
+
+  <rect x="14.0" y="44.0" width="958.0" height="18.4" fill="#3b4252"/>
+  <rect x="22.4" y="80.0" width="210.4" height="18.4" fill="#88c0d0"/>
+  <rect x="22.4" y="98.0" width="210.4" height="18.4" fill="#88c0d0"/>
+  <rect x="652.4" y="548.0" width="319.6" height="18.4" fill="#3b4252"/>
+  <rect x="14.0" y="566.0" width="958.0" height="18.4" fill="#3b4252"/>
+  <rect x="22.4" y="602.0" width="84.4" height="18.4" fill="#3b4252"/>
+  <rect x="123.2" y="602.0" width="76.0" height="18.4" fill="#3b4252"/>
+  <rect x="215.6" y="602.0" width="84.4" height="18.4" fill="#3b4252"/>
+  <rect x="316.4" y="602.0" width="76.0" height="18.4" fill="#3b4252"/>
+  <rect x="408.8" y="602.0" width="84.4" height="18.4" fill="#3b4252"/>
+  <rect x="602.0" y="602.0" width="76.0" height="18.4" fill="#3b4252"/>
+  <rect x="694.4" y="602.0" width="84.4" height="18.4" fill="#3b4252"/>
+  <rect x="795.2" y="602.0" width="76.0" height="18.4" fill="#3b4252"/>
+  <rect x="896.0" y="602.0" width="76.0" height="18.4" fill="#3b4252"/>
+  <path d="M22.4,125.0H232.4M22.4,179.0H232.4" fill="none" stroke="#81a1c1" stroke-width="1.2"/>
+  <path d="M22.4,69.2H16.6V80.0M22.4,72.8H19.8V80.0M22.4,69.2H39.2M22.4,72.8H39.2M207.2,69.2H232.4M207.2,72.8H232.4M232.4,69.2H238.2V80.0M232.4,72.8H235.0V80.0M249.2,69.2H243.4V80.0M249.2,72.8H246.6V80.0M249.2,69.2H299.6M249.2,72.8H299.6M593.6,69.2H644.0M593.6,72.8H644.0M644.0,69.2H649.8V80.0M644.0,72.8H646.6V80.0M660.8,71.0H656.6V80.0M786.8,71.0H963.2M963.2,71.0H967.4V80.0M16.6,80.0V98.0M19.8,80.0V98.0M235.0,80.0V98.0M238.2,80.0V98.0M243.4,80.0V98.0M246.6,80.0V98.0M646.6,80.0V98.0M649.8,80.0V98.0M656.6,80.0V98.0M967.4,80.0V98.0M16.6,98.0V116.0M19.8,98.0V116.0M235.0,98.0V116.0M238.2,98.0V116.0M243.4,98.0V116.0M246.6,98.0V116.0M646.6,98.0V116.0M649.8,98.0V116.0M656.6,98.0V116.0M967.4,98.0V116.0M16.6,116.0V134.0M19.8,116.0V134.0M235.0,116.0V134.0M238.2,116.0V134.0M243.4,116.0V134.0M246.6,116.0V134.0M646.6,116.0V134.0M649.8,116.0V134.0M656.6,116.0V134.0M967.4,116.0V134.0M16.6,134.0V152.0M19.8,134.0V152.0M235.0,134.0V152.0M238.2,134.0V152.0M243.4,134.0V152.0M246.6,134.0V152.0M646.6,134.0V152.0M649.8,134.0V152.0M656.6,134.0V152.0M967.4,134.0V152.0M16.6,152.0V170.0M19.8,152.0V170.0M235.0,152.0V170.0M238.2,152.0V170.0M243.4,152.0V170.0M246.6,152.0V170.0M646.6,152.0V170.0M649.8,152.0V170.0M656.6,152.0V170.0M967.4,152.0V170.0M16.6,170.0V188.0M19.8,170.0V188.0M235.0,170.0V188.0M238.2,170.0V188.0M243.4,170.0V188.0M246.6,170.0V188.0M646.6,170.0V188.0M649.8,170.0V188.0M656.6,170.0V188.0M967.4,170.0V188.0M16.6,188.0V206.0M19.8,188.0V206.0M235.0,188.0V206.0M238.2,188.0V206.0M243.4,188.0V206.0M246.6,188.0V206.0M646.6,188.0V206.0M649.8,188.0V206.0M656.6,188.0V206.0M967.4,188.0V206.0M16.6,206.0V224.0M19.8,206.0V224.0M235.0,206.0V224.0M238.2,206.0V224.0M243.4,206.0V224.0M246.6,206.0V224.0M646.6,206.0V224.0M649.8,206.0V224.0M656.6,206.0V224.0M967.4,206.0V224.0M16.6,224.0V242.0M19.8,224.0V242.0M235.0,224.0V242.0M238.2,224.0V242.0M243.4,224.0V242.0M246.6,224.0V242.0M646.6,224.0V242.0M649.8,224.0V242.0M656.6,224.0V242.0M967.4,224.0V242.0M16.6,242.0V260.0M19.8,242.0V260.0M235.0,242.0V260.0M238.2,242.0V260.0M243.4,242.0V260.0M246.6,242.0V260.0M646.6,242.0V260.0M649.8,242.0V260.0M656.6,242.0V260.0M967.4,242.0V260.0M16.6,260.0V278.0M19.8,260.0V278.0M235.0,260.0V278.0M238.2,260.0V278.0M243.4,260.0V278.0M246.6,260.0V278.0M646.6,260.0V278.0M649.8,260.0V278.0M656.6,260.0V278.0M967.4,260.0V278.0M16.6,278.0V296.0M19.8,278.0V296.0M235.0,278.0V296.0M238.2,278.0V296.0M243.4,278.0V296.0M246.6,278.0V296.0M646.6,278.0V296.0M649.8,278.0V296.0M656.6,278.0V296.0M967.4,278.0V296.0M16.6,296.0V314.0M19.8,296.0V314.0M235.0,296.0V314.0M238.2,296.0V314.0M243.4,296.0V314.0M246.6,296.0V314.0M646.6,296.0V314.0M649.8,296.0V314.0M656.6,296.0V314.0M967.4,296.0V314.0M16.6,314.0V332.0M19.8,314.0V332.0M235.0,314.0V332.0M238.2,314.0V332.0M243.4,314.0V332.0M246.6,314.0V332.0M646.6,314.0V332.0M649.8,314.0V332.0M656.6,314.0V332.0M967.4,314.0V332.0M16.6,332.0V350.0M19.8,332.0V350.0M235.0,332.0V350.0M238.2,332.0V350.0M243.4,332.0V350.0M246.6,332.0V350.0M646.6,332.0V350.0M649.8,332.0V350.0M656.6,332.0V350.0M967.4,332.0V350.0M16.6,350.0V368.0M19.8,350.0V368.0M235.0,350.0V368.0M238.2,350.0V368.0M243.4,350.0V368.0M246.6,350.0V368.0M646.6,350.0V368.0M649.8,350.0V368.0M656.6,350.0V368.0M967.4,350.0V368.0M16.6,368.0V386.0M19.8,368.0V386.0M235.0,368.0V386.0M238.2,368.0V386.0M243.4,368.0V386.0M246.6,368.0V386.0M646.6,368.0V386.0M649.8,368.0V386.0M656.6,368.0V386.0M967.4,368.0V386.0M16.6,386.0V404.0M19.8,386.0V404.0M235.0,386.0V404.0M238.2,386.0V404.0M243.4,386.0V404.0M246.6,386.0V404.0M646.6,386.0V404.0M649.8,386.0V404.0M656.6,386.0V404.0M967.4,386.0V404.0M16.6,404.0V422.0M19.8,404.0V422.0M235.0,404.0V422.0M238.2,404.0V422.0M243.4,404.0V422.0M246.6,404.0V422.0M646.6,404.0V422.0M649.8,404.0V422.0M656.6,404.0V422.0M967.4,404.0V422.0M16.6,422.0V440.0M19.8,422.0V440.0M235.0,422.0V440.0M238.2,422.0V440.0M243.4,422.0V440.0M246.6,422.0V440.0M646.6,422.0V440.0M649.8,422.0V440.0M656.6,422.0V440.0M967.4,422.0V440.0M16.6,440.0V458.0M19.8,440.0V458.0M235.0,440.0V458.0M238.2,440.0V458.0M243.4,440.0V458.0M246.6,440.0V458.0M646.6,440.0V458.0M649.8,440.0V458.0M656.6,440.0V458.0M967.4,440.0V458.0M16.6,458.0V476.0M19.8,458.0V476.0M235.0,458.0V476.0M238.2,458.0V476.0M243.4,458.0V476.0M246.6,458.0V476.0M646.6,458.0V476.0M649.8,458.0V476.0M656.6,458.0V476.0M967.4,458.0V476.0M16.6,476.0V494.0M19.8,476.0V494.0M235.0,476.0V494.0M238.2,476.0V494.0M243.4,476.0V494.0M246.6,476.0V494.0M646.6,476.0V494.0M649.8,476.0V494.0M656.6,476.0V494.0M967.4,476.0V494.0M16.6,494.0V512.0M19.8,494.0V512.0M235.0,494.0V512.0M238.2,494.0V512.0M243.4,494.0V512.0M246.6,494.0V512.0M646.6,494.0V512.0M649.8,494.0V512.0M656.6,494.0V512.0M967.4,494.0V512.0M16.6,512.0V530.0M19.8,512.0V530.0M235.0,512.0V530.0M238.2,512.0V530.0M243.4,512.0V530.0M246.6,512.0V530.0M646.6,512.0V530.0M649.8,512.0V530.0M656.6,512.0V530.0M967.4,512.0V530.0M16.6,530.0V548.0M19.8,530.0V548.0M235.0,530.0V548.0M238.2,530.0V548.0M243.4,530.0V548.0M246.6,530.0V548.0M646.6,530.0V548.0M649.8,530.0V548.0M656.6,530.0V539.0H660.8M660.8,539.0H963.2M967.4,530.0V539.0H963.2M16.6,548.0V558.8H22.4M19.8,548.0V555.2H22.4M22.4,555.2H232.4M22.4,558.8H232.4M238.2,548.0V558.8H232.4M235.0,548.0V555.2H232.4M243.4,548.0V558.8H249.2M246.6,548.0V555.2H249.2M249.2,555.2H644.0M249.2,558.8H644.0M649.8,548.0V558.8H644.0M646.6,548.0V555.2H644.0" fill="none" stroke="#d8dee9" stroke-width="1.2"/>
+  <text x="22.4" y="58.0" fill="#e5e9f0" textLength="428.4" lengthAdjust="spacing">innc5 - Sessions | 1 running | 0 unread - b Notices</text>
+  <text x="47.6" y="76.0" fill="#d8dee9" textLength="151.2" lengthAdjust="spacing">Shell sessions (3)</text>
+  <text x="308.0" y="76.0" fill="#d8dee9" textLength="277.2" lengthAdjust="spacing">innc5-dev · Codex | shell running</text>
+  <text x="669.2" y="76.0" fill="#d8dee9" textLength="109.2" lengthAdjust="spacing">Session notes</text>
+  <text x="22.4" y="94.0" fill="#191d27" textLength="92.4" lengthAdjust="spacing" font-weight="700">* innc5-dev</text>
+  <text x="190.4" y="94.0" fill="#191d27" textLength="42.0" lengthAdjust="spacing" font-weight="700">[Cdx]</text>
+  <text x="249.2" y="94.0" fill="#11a8cd" textLength="268.8" lengthAdjust="spacing" font-weight="700">$ cargo test -- --test-threads=1</text>
+  <text x="660.8" y="94.0" fill="#d8dee9" textLength="142.8" lengthAdjust="spacing">Release checklist</text>
+  <text x="22.4" y="112.0" fill="#191d27" textLength="109.2" lengthAdjust="spacing" font-weight="700">shell running</text>
+  <text x="274.4" y="112.0" fill="#d8dee9" textLength="369.6" lengthAdjust="spacing">Compiling its-not-nc5 v0.9.0 (/workspace/inn</text>
+  <text x="660.8" y="112.0" fill="#d8dee9" textLength="243.6" lengthAdjust="spacing">- cargo test --test-threads=1</text>
+  <text x="282.8" y="130.0" fill="#d8dee9" textLength="361.2" lengthAdjust="spacing">Finished `test` profile [unoptimized + debu</text>
+  <text x="660.8" y="130.0" fill="#d8dee9" textLength="168.0" lengthAdjust="spacing">- innc5 --key-report</text>
+  <text x="22.4" y="148.0" fill="#d8dee9" textLength="100.8" lengthAdjust="spacing" font-weight="700">* test-watch</text>
+  <text x="190.4" y="148.0" fill="#d8dee9" textLength="33.6" lengthAdjust="spacing">[Sh]</text>
+  <text x="291.2" y="148.0" fill="#d8dee9" textLength="235.2" lengthAdjust="spacing">Running unittests src/lib.rs</text>
+  <text x="660.8" y="148.0" fill="#d8dee9" textLength="218.4" lengthAdjust="spacing">- docgen --check (CI gate)</text>
+  <text x="22.4" y="166.0" fill="#81a1c1" textLength="109.2" lengthAdjust="spacing">saved history</text>
+  <text x="190.4" y="166.0" fill="#ebcb8b" textLength="42.0" lengthAdjust="spacing">2 new</text>
+  <text x="249.2" y="184.0" fill="#d8dee9" textLength="142.8" lengthAdjust="spacing">running 196 tests</text>
+  <text x="22.4" y="202.0" fill="#d8dee9" textLength="92.4" lengthAdjust="spacing" font-weight="700">docs-review</text>
+  <text x="190.4" y="202.0" fill="#d8dee9" textLength="33.6" lengthAdjust="spacing">[Cl]</text>
+  <text x="249.2" y="202.0" fill="#d8dee9" textLength="394.8" lengthAdjust="spacing">test appearance::tests::detects_terminal_color_</text>
+  <text x="22.4" y="220.0" fill="#81a1c1" textLength="109.2" lengthAdjust="spacing">saved history</text>
+  <text x="249.2" y="220.0" fill="#d8dee9" textLength="394.8" lengthAdjust="spacing">test terminal::links::tests::resolves_file_line</text>
+  <text x="249.2" y="238.0" fill="#d8dee9" textLength="394.8" lengthAdjust="spacing">test terminal::prefix::tests::registry_has_uniq</text>
+  <text x="249.2" y="256.0" fill="#d8dee9" textLength="394.8" lengthAdjust="spacing">test watcher::tests::coalesces_burst_events ...</text>
+  <text x="249.2" y="292.0" fill="#d8dee9" textLength="100.8" lengthAdjust="spacing">test result:</text>
+  <text x="358.4" y="292.0" fill="#0dbc79" textLength="16.8" lengthAdjust="spacing" font-weight="700">ok</text>
+  <text x="375.2" y="292.0" fill="#d8dee9" textLength="268.8" lengthAdjust="spacing">. 196 passed; 0 failed; 0 ignore</text>
+  <text x="249.2" y="328.0" fill="#e5e510" textLength="67.2" lengthAdjust="spacing">warning:</text>
+  <text x="324.8" y="328.0" fill="#d8dee9" textLength="184.8" lengthAdjust="spacing">clickable link demo at</text>
+  <text x="518.0" y="328.0" fill="#d8dee9" textLength="126.0" lengthAdjust="spacing" text-decoration="underline">src/terminal/li</text>
+  <text x="249.2" y="346.0" fill="#11a8cd" font-weight="700">$</text>
+  <text x="652.4" y="562.0" fill="#e5e9f0" textLength="294.0" lengthAdjust="spacing">Autosaved with session | Ln 4 Col 1</text>
+  <text x="14.0" y="580.0" fill="#e5e9f0" textLength="327.6" lengthAdjust="spacing">innc5-dev | /bin/zsh | /workspace/innc5</text>
+  <text x="652.4" y="580.0" fill="#e5e9f0" textLength="319.2" lengthAdjust="spacing">F8 Input | F5 Zoom | Shift+arrows Sele</text>
+  <text x="14.0" y="598.0" fill="#d8dee9" textLength="554.4" lengthAdjust="spacing">Ctrl-A prefix | Ctrl+Click open file:line:col | e Notes | / Search</text>
+  <text x="14.0" y="616.0" fill="#d8dee9">1</text>
+  <text x="22.4" y="616.0" fill="#e5e9f0" textLength="67.2" lengthAdjust="spacing">Help (?)</text>
+  <text x="114.8" y="616.0" fill="#d8dee9">2</text>
+  <text x="123.2" y="616.0" fill="#e5e9f0" textLength="75.6" lengthAdjust="spacing">Files (f)</text>
+  <text x="207.2" y="616.0" fill="#d8dee9">3</text>
+  <text x="215.6" y="616.0" fill="#e5e9f0" textLength="67.2" lengthAdjust="spacing">Term (i)</text>
+  <text x="308.0" y="616.0" fill="#d8dee9">4</text>
+  <text x="316.4" y="616.0" fill="#e5e9f0" textLength="67.2" lengthAdjust="spacing">Work (w)</text>
+  <text x="400.4" y="616.0" fill="#d8dee9">5</text>
+  <text x="408.8" y="616.0" fill="#e5e9f0" textLength="58.8" lengthAdjust="spacing">Git (g)</text>
+  <text x="501.2" y="616.0" fill="#81a1c1" textLength="67.2" lengthAdjust="spacing" opacity="0.65">6Restart</text>
+  <text x="593.6" y="616.0" fill="#d8dee9">7</text>
+  <text x="602.0" y="616.0" fill="#e5e9f0" textLength="58.8" lengthAdjust="spacing">New (n)</text>
+  <text x="686.0" y="616.0" fill="#d8dee9">8</text>
+  <text x="694.4" y="616.0" fill="#e5e9f0" textLength="67.2" lengthAdjust="spacing">Stop (x)</text>
+  <text x="786.8" y="616.0" fill="#d8dee9">9</text>
+  <text x="795.2" y="616.0" fill="#e5e9f0" textLength="33.6" lengthAdjust="spacing">Menu</text>
+  <text x="879.2" y="616.0" fill="#d8dee9" textLength="16.8" lengthAdjust="spacing">10</text>
+  <text x="896.0" y="616.0" fill="#e5e9f0" textLength="67.2" lengthAdjust="spacing">Quit (q)</text>
+</g>
+<rect x="0.5" y="0.5" width="985" height="629" rx="10" ry="10" fill="none" stroke="#30363d" stroke-width="1"/>
+</svg>

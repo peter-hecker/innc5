@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 986 630" width="986" height="630" role="img" aria-label="innc5 — Live Ctrl-A Which-Key Command Prefix">
+<defs>
+  <clipPath id="term-clip">
+    <rect x="0" y="0" width="986" height="630" rx="10" ry="10"/>
+  </clipPath>
+</defs>
+<style>
+  text {
+    font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, Menlo, Consolas, monospace;
+    font-size: 14px;
+    white-space: pre;
+  }
+  .title {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+    font-size: 12px;
+    fill: #9da5b4;
+  }
+</style>
+<g clip-path="url(#term-clip)">
+  <rect x="0" y="0" width="986" height="630" fill="#191d27"/>
+  <rect x="0" y="0" width="986" height="34" fill="#181a1f"/>
+  <circle cx="20" cy="17" r="5.5" fill="#ff5f56"/>
+  <circle cx="38" cy="17" r="5.5" fill="#ffbd2e"/>
+  <circle cx="56" cy="17" r="5.5" fill="#27c93f"/>
+  <text x="493.0" y="21" text-anchor="middle" class="title">innc5 — Live Ctrl-A Which-Key Command Prefix</text>
+
+  <rect x="14.0" y="44.0" width="958.0" height="18.4" fill="#3b4252"/>
+  <rect x="14.0" y="386.0" width="958.0" height="18.4" fill="#3b4252"/>
+  <rect x="14.0" y="404.0" width="958.0" height="18.4" fill="#3b4252"/>
+  <rect x="14.0" y="422.0" width="958.0" height="18.4" fill="#3b4252"/>
+  <rect x="14.0" y="440.0" width="958.0" height="18.4" fill="#3b4252"/>
+  <rect x="14.0" y="458.0" width="958.0" height="18.4" fill="#3b4252"/>
+  <rect x="14.0" y="476.0" width="958.0" height="18.4" fill="#3b4252"/>
+  <rect x="14.0" y="494.0" width="958.0" height="18.4" fill="#3b4252"/>
+  <rect x="14.0" y="512.0" width="958.0" height="18.4" fill="#3b4252"/>
+  <rect x="14.0" y="530.0" width="958.0" height="18.4" fill="#3b4252"/>
+  <rect x="14.0" y="548.0" width="958.0" height="18.4" fill="#3b4252"/>
+  <rect x="14.0" y="566.0" width="958.0" height="18.4" fill="#3b4252"/>
+  <rect x="14.0" y="602.0" width="958.0" height="18.4" fill="#3b4252"/>
+  <path d="M22.4,69.2H16.6V80.0M22.4,72.8H19.8V80.0M22.4,69.2H341.6M22.4,72.8H341.6M635.6,69.2H963.2M635.6,72.8H963.2M963.2,69.2H969.0V80.0M963.2,72.8H965.8V80.0M16.6,80.0V98.0M19.8,80.0V98.0M965.8,80.0V98.0M969.0,80.0V98.0M16.6,98.0V116.0M19.8,98.0V116.0M965.8,98.0V116.0M969.0,98.0V116.0M16.6,116.0V134.0M19.8,116.0V134.0M965.8,116.0V134.0M969.0,116.0V134.0M16.6,134.0V152.0M19.8,134.0V152.0M965.8,134.0V152.0M969.0,134.0V152.0M16.6,152.0V170.0M19.8,152.0V170.0M965.8,152.0V170.0M969.0,152.0V170.0M16.6,170.0V188.0M19.8,170.0V188.0M965.8,170.0V188.0M969.0,170.0V188.0M16.6,188.0V206.0M19.8,188.0V206.0M965.8,188.0V206.0M969.0,188.0V206.0M16.6,206.0V224.0M19.8,206.0V224.0M965.8,206.0V224.0M969.0,206.0V224.0M16.6,224.0V242.0M19.8,224.0V242.0M965.8,224.0V242.0M969.0,224.0V242.0M16.6,242.0V260.0M19.8,242.0V260.0M965.8,242.0V260.0M969.0,242.0V260.0M16.6,260.0V278.0M19.8,260.0V278.0M965.8,260.0V278.0M969.0,260.0V278.0M16.6,278.0V296.0M19.8,278.0V296.0M965.8,278.0V296.0M969.0,278.0V296.0M16.6,296.0V314.0M19.8,296.0V314.0M965.8,296.0V314.0M969.0,296.0V314.0M16.6,314.0V332.0M19.8,314.0V332.0M965.8,314.0V332.0M969.0,314.0V332.0M16.6,332.0V350.0M19.8,332.0V350.0M965.8,332.0V350.0M969.0,332.0V350.0M16.6,350.0V368.0M19.8,350.0V368.0M965.8,350.0V368.0M969.0,350.0V368.0M16.6,368.0V386.0M19.8,368.0V386.0M965.8,368.0V386.0M969.0,368.0V386.0" fill="none" stroke="#d8dee9" stroke-width="1.2"/>
+  <path d="M22.4,395.0H18.2V404.0M526.4,395.0H963.2M963.2,395.0H967.4V404.0M18.2,404.0V422.0M967.4,404.0V422.0M18.2,422.0V440.0M967.4,422.0V440.0M18.2,440.0V458.0M967.4,440.0V458.0M18.2,458.0V476.0M967.4,458.0V476.0M18.2,476.0V494.0M967.4,476.0V494.0M18.2,494.0V512.0M967.4,494.0V512.0M18.2,512.0V530.0M967.4,512.0V530.0M18.2,530.0V548.0M967.4,530.0V548.0M18.2,548.0V566.0M967.4,548.0V566.0M18.2,566.0V575.0H22.4M22.4,575.0H963.2M967.4,566.0V575.0H963.2" fill="none" stroke="#ffffff" stroke-width="1.2"/>
+  <text x="22.4" y="58.0" fill="#e5e9f0" textLength="487.2" lengthAdjust="spacing">innc5 - Sessions | 1 running | 0 unread - ctrl-a b Notices</text>
+  <text x="350.0" y="76.0" fill="#d8dee9" textLength="277.2" lengthAdjust="spacing">innc5-dev · Codex | shell running</text>
+  <text x="22.4" y="94.0" fill="#11a8cd" textLength="268.8" lengthAdjust="spacing" font-weight="700">$ cargo test -- --test-threads=1</text>
+  <text x="47.6" y="112.0" fill="#d8dee9" textLength="394.8" lengthAdjust="spacing">Compiling its-not-nc5 v0.9.0 (/workspace/innc5)</text>
+  <text x="56.0" y="130.0" fill="#d8dee9" textLength="571.2" lengthAdjust="spacing">Finished `test` profile [unoptimized + debuginfo] target(s) in 2.41s</text>
+  <text x="64.4" y="148.0" fill="#d8dee9" textLength="235.2" lengthAdjust="spacing">Running unittests src/lib.rs</text>
+  <text x="22.4" y="184.0" fill="#d8dee9" textLength="142.8" lengthAdjust="spacing">running 196 tests</text>
+  <text x="22.4" y="202.0" fill="#d8dee9" textLength="487.2" lengthAdjust="spacing">test appearance::tests::detects_terminal_color_support ...</text>
+  <text x="518.0" y="202.0" fill="#0dbc79" textLength="16.8" lengthAdjust="spacing">ok</text>
+  <text x="22.4" y="220.0" fill="#d8dee9" textLength="462.0" lengthAdjust="spacing">test terminal::links::tests::resolves_file_line_col ...</text>
+  <text x="492.8" y="220.0" fill="#0dbc79" textLength="16.8" lengthAdjust="spacing">ok</text>
+  <text x="22.4" y="238.0" fill="#d8dee9" textLength="487.2" lengthAdjust="spacing">test terminal::prefix::tests::registry_has_unique_keys ...</text>
+  <text x="518.0" y="238.0" fill="#0dbc79" textLength="16.8" lengthAdjust="spacing">ok</text>
+  <text x="22.4" y="256.0" fill="#d8dee9" textLength="394.8" lengthAdjust="spacing">test watcher::tests::coalesces_burst_events ...</text>
+  <text x="425.6" y="256.0" fill="#0dbc79" textLength="16.8" lengthAdjust="spacing">ok</text>
+  <text x="22.4" y="292.0" fill="#d8dee9" textLength="100.8" lengthAdjust="spacing">test result:</text>
+  <text x="131.6" y="292.0" fill="#0dbc79" textLength="16.8" lengthAdjust="spacing" font-weight="700">ok</text>
+  <text x="148.4" y="292.0" fill="#d8dee9" textLength="277.2" lengthAdjust="spacing">. 196 passed; 0 failed; 0 ignored</text>
+  <text x="22.4" y="328.0" fill="#e5e510" textLength="67.2" lengthAdjust="spacing">warning:</text>
+  <text x="98.0" y="328.0" fill="#d8dee9" textLength="184.8" lengthAdjust="spacing">clickable link demo at</text>
+  <text x="291.2" y="328.0" fill="#d8dee9" textLength="226.8" lengthAdjust="spacing" text-decoration="underline">src/terminal/links.rs:42:10</text>
+  <text x="22.4" y="346.0" fill="#11a8cd" font-weight="700">$</text>
+  <text x="30.8" y="400.0" fill="#ffffff" textLength="487.2" lengthAdjust="spacing">ctrl-a — Command prefix (ctrl-a again sends · Esc cancels)</text>
+  <text x="22.4" y="418.0" fill="#ffffff" textLength="58.8" lengthAdjust="spacing" font-weight="700" text-decoration="underline">Session</text>
+  <text x="257.6" y="418.0" fill="#ffffff" textLength="42.0" lengthAdjust="spacing" font-weight="700" text-decoration="underline">Notes</text>
+  <text x="492.8" y="418.0" fill="#ffffff" textLength="67.2" lengthAdjust="spacing" font-weight="700" text-decoration="underline">Navigate</text>
+  <text x="728.0" y="418.0" fill="#ffffff" textLength="75.6" lengthAdjust="spacing" font-weight="700" text-decoration="underline">Workspace</text>
+  <text x="22.4" y="436.0" fill="#ffff55" font-weight="700">s</text>
+  <text x="56.0" y="436.0" fill="#ffffff" textLength="100.8" lengthAdjust="spacing">Session list</text>
+  <text x="257.6" y="436.0" fill="#ffff55" font-weight="700">e</text>
+  <text x="291.2" y="436.0" fill="#ffffff" textLength="100.8" lengthAdjust="spacing">Toggle notes</text>
+  <text x="492.8" y="436.0" fill="#ffff55" font-weight="700">/</text>
+  <text x="526.4" y="436.0" fill="#ffffff" textLength="109.2" lengthAdjust="spacing">Search output</text>
+  <text x="728.0" y="436.0" fill="#ffff55" font-weight="700">f</text>
+  <text x="761.6" y="436.0" fill="#ffffff" textLength="42.0" lengthAdjust="spacing">Files</text>
+  <text x="22.4" y="454.0" fill="#ffff55" font-weight="700">n</text>
+  <text x="56.0" y="454.0" fill="#ffffff" textLength="92.4" lengthAdjust="spacing">New session</text>
+  <text x="257.6" y="454.0" fill="#ffff55" font-weight="700">c</text>
+  <text x="291.2" y="454.0" fill="#ffffff" textLength="92.4" lengthAdjust="spacing">Collect sel</text>
+  <text x="492.8" y="454.0" fill="#ffff55" font-weight="700">[</text>
+  <text x="526.4" y="454.0" fill="#ffffff" textLength="100.8" lengthAdjust="spacing">Prev session</text>
+  <text x="728.0" y="454.0" fill="#ffff55" font-weight="700">w</text>
+  <text x="761.6" y="454.0" fill="#ffffff" textLength="75.6" lengthAdjust="spacing">Workspace</text>
+  <text x="22.4" y="472.0" fill="#ffff55" font-weight="700">y</text>
+  <text x="56.0" y="472.0" fill="#ffffff" textLength="75.6" lengthAdjust="spacing">Duplicate</text>
+  <text x="257.6" y="472.0" fill="#ffff55" font-weight="700">a</text>
+  <text x="291.2" y="472.0" fill="#ffffff" textLength="109.2" lengthAdjust="spacing">Note to input</text>
+  <text x="492.8" y="472.0" fill="#ffff55" font-weight="700">]</text>
+  <text x="526.4" y="472.0" fill="#ffffff" textLength="100.8" lengthAdjust="spacing">Next session</text>
+  <text x="728.0" y="472.0" fill="#ffff55" font-weight="700">g</text>
+  <text x="761.6" y="472.0" fill="#ffffff" textLength="25.2" lengthAdjust="spacing">Git</text>
+  <text x="22.4" y="490.0" fill="#ffff55" font-weight="700">u</text>
+  <text x="56.0" y="490.0" fill="#ffffff" textLength="50.4" lengthAdjust="spacing">Rename</text>
+  <text x="257.6" y="490.0" fill="#ffff55" font-weight="700">v</text>
+  <text x="291.2" y="490.0" fill="#ffffff" textLength="100.8" lengthAdjust="spacing">Export notes</text>
+  <text x="492.8" y="490.0" fill="#ffff55" font-weight="700">b</text>
+  <text x="526.4" y="490.0" fill="#ffffff" textLength="109.2" lengthAdjust="spacing">Notifications</text>
+  <text x="728.0" y="490.0" fill="#ffff55" font-weight="700">t</text>
+  <text x="761.6" y="490.0" fill="#ffffff" textLength="100.8" lengthAdjust="spacing">Terminal app</text>
+  <text x="22.4" y="508.0" fill="#ffff55" font-weight="700">p</text>
+  <text x="56.0" y="508.0" fill="#ffffff" textLength="92.4" lengthAdjust="spacing">Pin / unpin</text>
+  <text x="257.6" y="508.0" fill="#ffff55" font-weight="700">m</text>
+  <text x="291.2" y="508.0" fill="#ffffff" textLength="84.0" lengthAdjust="spacing">Zoom notes</text>
+  <text x="492.8" y="508.0" fill="#ffff55" font-weight="700">?</text>
+  <text x="526.4" y="508.0" fill="#ffffff" textLength="33.6" lengthAdjust="spacing">Help</text>
+  <text x="22.4" y="526.0" fill="#ffff55" font-weight="700">x</text>
+  <text x="56.0" y="526.0" fill="#ffffff" textLength="84.0" lengthAdjust="spacing">Stop shell</text>
+  <text x="257.6" y="526.0" fill="#ffff55" font-weight="700">←</text>
+  <text x="291.2" y="526.0" fill="#ffffff" textLength="92.4" lengthAdjust="spacing">Wider notes</text>
+  <text x="492.8" y="526.0" fill="#ffff55" font-weight="700">q</text>
+  <text x="526.4" y="526.0" fill="#ffffff" textLength="33.6" lengthAdjust="spacing">Quit</text>
+  <text x="22.4" y="544.0" fill="#e5e5e5" opacity="0.65">r</text>
+  <text x="56.0" y="544.0" fill="#e5e5e5" textLength="58.8" lengthAdjust="spacing" opacity="0.65">Restart</text>
+  <text x="257.6" y="544.0" fill="#ffff55" font-weight="700">→</text>
+  <text x="291.2" y="544.0" fill="#ffffff" textLength="100.8" lengthAdjust="spacing">Narrow notes</text>
+  <text x="257.6" y="562.0" fill="#e5e5e5" textLength="134.4" lengthAdjust="spacing" opacity="0.65">Tab Switch focus</text>
+  <text x="14.0" y="598.0" fill="#d8dee9" textLength="268.8" lengthAdjust="spacing">Prefix active · choose a command</text>
+  <text x="14.0" y="616.0" fill="#e5e9f0" textLength="126.0" lengthAdjust="spacing">a Note to input</text>
+  <text x="156.8" y="616.0" fill="#e5e9f0" textLength="67.2" lengthAdjust="spacing">u Rename</text>
+  <text x="240.8" y="616.0" fill="#e5e9f0" textLength="42.0" lengthAdjust="spacing">p Pin</text>
+  <text x="299.6" y="616.0" fill="#e5e9f0" textLength="75.6" lengthAdjust="spacing">←/→ Split</text>
+  <text x="392.0" y="616.0" fill="#e5e9f0" textLength="50.4" lengthAdjust="spacing">m Zoom</text>
+  <text x="459.2" y="616.0" fill="#e5e9f0" textLength="58.8" lengthAdjust="spacing">e Notes</text>
+  <text x="534.8" y="616.0" fill="#e5e9f0" textLength="75.6" lengthAdjust="spacing">c Collect</text>
+  <text x="627.2" y="616.0" fill="#e5e9f0" textLength="67.2" lengthAdjust="spacing">/ Search</text>
+  <text x="711.2" y="616.0" fill="#e5e9f0" textLength="75.6" lengthAdjust="spacing">Tab Focus</text>
+  <text x="803.6" y="616.0" fill="#e5e9f0" textLength="100.8" lengthAdjust="spacing">s Sessions …</text>
+</g>
+<rect x="0.5" y="0.5" width="985" height="629" rx="10" ry="10" fill="none" stroke="#30363d" stroke-width="1"/>
+</svg>
