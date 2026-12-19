@@ -4,6 +4,12 @@ All notable changes to **innc5** are documented in this file.
 
 ## [Unreleased]
 
+### Security
+- **Patched `serde_json` & Replaced Yanked `serde`:** Updated `serde` (`1.0.229` → `1.0.230`) and `serde_json` (`1.0.120` → `1.0.157`) to address `RUSTSEC-2026-0650` and `RUSTSEC-2026-0659`.
+
+### Changed
+- **MSRV & CI Audit Gate:** Aligned declared MSRV in `Cargo.toml` and CI to Rust `1.91` (matching `notify-types`) and granted `checks: write` to the `cargo-audit` CI job.
+
 ## [0.11.0] - 2026-12-19
 
 ### Added
