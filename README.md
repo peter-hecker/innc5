@@ -14,11 +14,11 @@
 
 ## Why innc5?
 
-- **Classic two-pane ergonomics, modernized:** Double-line Full and Brief (`Ctrl-B`) panes, instant `1–9`/`0` digit shortcuts alongside `F1–F10` (no `Fn` key needed), pull-down menus (`F9`), full mouse navigation, live filesystem auto-refresh (`notify`), and defensive background file operations with per-file conflict resolution.
+- **Classic two-pane ergonomics, modernized:** Double-line Full and Brief (`Ctrl-B`) panes with visible-window rendering and cached timestamps for large directories, instant `1–9`/`0` digit shortcuts alongside `F1–F10` (no `Fn` key needed), pull-down menus (`F9`), full mouse navigation, live filesystem auto-refresh (`notify`), multi-instance support (automatic temporary-session mode when another window owns session storage), and defensive background file operations with atomic same-filesystem renames, `mtime`/`xattr`-preserving copies, and non-intrusive per-file conflict resolution (queued while working in other views, explicit `Tab` + `Enter` to replace).
 - **Interactive Shell & CLI Agent sessions:** Run real PTY shells and native interactive CLIs (`codex`, `claude`, `agy`, `opencode`, or any command) right inside workspace directories — with a docked **Live `Ctrl-A` Which-Key** prefix menu, side-by-side **Session Notes**, scrollback search (`/`), clickable `file:line:col` links (`Ctrl+Click` / `Alt+Click`), notifications (`b`), and macOS separate session windows (`o` / `Alt+Enter`).
 - **Fast recursive, fuzzy & content search (`f`):** Filename/wildcard search, `nucleo`-ranked **Fuzzy path** search with match highlighting, and **Content** search (literal text & Regex) automatically accelerated by `ripgrep` (`rg`) with seamless built-in Rust fallback and `.gitignore` filters.
 - **Built-in Viewer, UTF-8 Editor & Git/Worktrees:** Syntax-highlighted viewer (`F3`) and safe internal editor (`F4`) with undo/redo and stale-file checks, clean external editor handoff (`Ctrl-E`), plus a live **Git status/diff inspector (`g`)** and isolated **Task Worktree** creation (`n`).
-- **Built for local terminals, `tmux`, and SSH:** Automatic TrueColor / 256 / 16 / monochrome color adaptation (including macOS `Terminal.app`), Kitty keyboard protocol with universal fallbacks, native clipboard with automatic **OSC 52** over SSH, and built-in `--key-report` / `--key-check`.
+- **Built for local terminals, `tmux`, and SSH:** Automatic TrueColor / 256 / 16 / monochrome color adaptation (including macOS `Terminal.app`), Kitty keyboard protocol with universal fallbacks, native clipboard with automatic **OSC 52** over SSH (drag-to-copy without single-click clobbering), graceful `SIGTERM`/`SIGHUP` shutdown with full terminal restoration, and built-in `--key-report` / `--key-check`.
 
 ### Interactive Sessions, Live `Ctrl-A` Which-Key & Git Inspector
 
@@ -108,3 +108,9 @@ Browse the complete bilingual user documentation (**English & Deutsch**) with fu
 - **[Themes & Configuration](https://peter-hecker.github.io/innc5/guides/themes-and-configuration/)**
 - **[Terminal Compatibility, `tmux` & SSH](https://peter-hecker.github.io/innc5/guides/terminal-compatibility/)**
 - **Auto-Generated References:** [Keyboard Shortcuts](https://peter-hecker.github.io/innc5/reference/shortcuts/) · [Ctrl-A Prefix Commands](https://peter-hecker.github.io/innc5/reference/prefix/) · [Configuration](https://peter-hecker.github.io/innc5/reference/configuration/)
+
+---
+
+## License
+
+Free for personal and commercial use; see [LICENSE](LICENSE) for full terms.

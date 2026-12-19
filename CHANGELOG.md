@@ -4,6 +4,32 @@ All notable changes to **innc5** are documented in this file.
 
 ## [Unreleased]
 
+## [0.11.0] - 2026-12-19
+
+### Added
+- **Project License (`LICENSE`):** Added explicit freeware/source-available `LICENSE` file (free for personal and commercial use; no resale or redistribution of modified versions without permission), referenced via `license-file = "LICENSE"` in `Cargo.toml`, packaged in release tarballs, synced to the public repo, and declared in the Homebrew formula.
+
+### Changed
+- **Centralized Input Ownership (`InputOwner`):** Unified keyboard, paste, mouse, notification visibility, and focus-indicator precedence under a single `App::input_owner()` model (`src/app/input.rs`), replacing duplicated overlay boolean chains across input, mouse, notices, and UI rendering.
+- **Safer Conflict Resolution Controls:** Removed bare single-letter hotkeys (`r`, `s`, `c`, `q`) from `Dialog::Conflict`; `Enter` continues to default safely to **Skip**, **Replace** requires explicit button selection (`Tab` + `Enter`), and `Esc` cancels.
+- **Faster Large-Directory Pane Rendering & Sorting:** Added a reusable batch `datetime::Formatter` (`src/datetime.rs`) and per-directory `TimestampCache` (`src/app/pane.rs`) built on the background listing thread, restricted Full-pane rendering to the visible row window (`src/ui/panes.rs`), skipped obscured pane/menu drawing under full-screen overlays (`src/ui.rs`), and precomputed lowercase sort keys in `src/fs.rs`.
+- **Multi-Instance Startup, Config Fallback & Readable CLI Errors:** Launching a second `innc5` instance while another owns the session store now opens cleanly in temporary-session mode (`| temp sessions` header indicator) without modifying the primary store; malformed `appearance.json` falls back to defaults while preserving the original file untouched; CLI startup errors print concise `Display` messages with path context instead of `Debug` structs.
+- **Lower Idle & Streaming Session Overhead:** Separate `--attach` windows now track `(screen_revision, prefix, colors)` to eliminate idle screen formatting and JSON serialization (`src/terminal/attach.rs`), and live PTY screen checkpointing is throttled to 3 s while metadata/note edits remain at 500 ms (`src/terminal/lifecycle.rs`).
+- **Native Atomic Rename & Metadata-Preserving Copy (`ops`):** Moving/renaming on the same filesystem now uses atomic no-clobber native renames (`renameatx_np` with `RENAME_EXCL` on macOS, `renameat2` with `RENAME_NOREPLACE` on Linux, and TOCTOU-checked `fs::rename` on explicit Replace), preserving inodes, hardlinks, `mtime`, `xattrs`, ACLs, and O(1) directory moves — including case-only renames (`Foo` → `foo`) on case-insensitive APFS — with automatic copy+delete fallback across filesystems. The copy path now preserves file/directory `mtime` and extended attributes (`xattrs`) alongside permissions.
+
+### Security
+- **Neutralized Repository Git Filters in Git Inspector & Worktrees:** Before running `git status`, `git diff`, or `git worktree add`, `innc5` inspects configured `filter.<name>.(clean|smudge|process|required)` keys via `git config` (without running filters) and disables each driver via `-c`, refusing inspection if a filter subsection name cannot be overridden safely (such as names containing `=`).
+
+- **CI Hardening, macOS Matrix, MSRV & Dependabot:** Added a macOS runner to CI (covering CoreFoundation FFI, `renameatx_np`, `xattrs`, and `attach_smoke.py`), an MSRV `1.89` compilation gate, `rustsec/audit-check` security audit, PTY smoke suites in the pre-release gate, commit-SHA pinning across all GitHub Actions workflows, and Dependabot `npm` coverage for `docs-site/`.
+- **Resilient Lock Acquisition Under Parallel Tests:** Added a brief bounded retry on `try_lock()` in `Storage::open` and `Persistence::open` so transient `fork()`-before-`exec()` descriptor inheritance no longer flakes parallel `cargo test` runs.
+
+### Fixed
+- **Async File Conflict & Error Dialog Focus Stealing:** Background file-operation conflict and error dialogs arriving while you are working outside the file panes (e.g., typing in a focused shell, editor, search, Git panel, or another dialog) are now queued with a non-intrusive `File prompt waiting` header indicator and open automatically when returning to Files; cancelling a job also unblocks any queued conflict.
+- **Viewer Input Over Focused Terminal Sessions:** Opening the full-screen viewer over a focused shell (such as via `Ctrl+Click` / `Alt+Click` on a `file:line:col` link) now routes all keys (`Esc`, `q`, `0`, arrows, `F1`, `F6`) to the viewer instead of leaking into the hidden terminal.
+- **Single-Click Clipboard Overwrite in Terminal Output:** Plain clicks inside a terminal pane no longer select or copy a single cell into the clipboard; actual drag movement is required before copying.
+- **Graceful `SIGTERM` / `SIGHUP` Shutdown:** Added Unix signal handling (`TerminationFlag`) in the main TUI loop and `--attach` client so `SIGTERM`/`SIGHUP` cleanly cancel active jobs, save session history/notes, terminate managed PTYs, remove temporary attach sockets, and restore host terminal state.
+- **Prompt `ripgrep` Cancellation:** Cancelling a content search (`Esc`) now actively terminates the `rg` child process even while stdout is silent and `read_line` is blocked (`src/search/content.rs`).
+
 ## [0.10.0] - 2026-12-17
 
 ### Added
